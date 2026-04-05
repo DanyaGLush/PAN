@@ -19,7 +19,7 @@ int main()
     cin >> C; 
     L = 0.5 * p * S * C * pow(V,2);
     cout << "Подъемная сила: " << L << endl;
-    cout << 'hekko';
-    cout << 'hekko';
+    cout << 'hekko'
+    
 }
 
