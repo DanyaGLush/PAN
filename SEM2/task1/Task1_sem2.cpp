@@ -28,5 +28,7 @@ int main()
     cout << 'test1';
 >>>>>>> test1
 cout << "Подъемная сила: " << L << endl;
+cout << 'hekko';
+cout << 'test1';
 }
 
