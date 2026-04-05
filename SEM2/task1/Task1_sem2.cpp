@@ -30,5 +30,6 @@ int main()
 cout << "Подъемная сила: " << L << endl;
 cout << 'hekko';
 cout << 'test1';
+dfgdf
 }
 
