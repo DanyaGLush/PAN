@@ -21,6 +21,11 @@ int main()
     cout << "Подъемная сила: " << L << endl;
     cout << 'hekko';
     cout << 'test1';
+<<<<<<< HEAD
     cout << 'test31';
+=======
+    cout << 'hekko';
+    cout << 'test1';
+>>>>>>> test1
 }
 
